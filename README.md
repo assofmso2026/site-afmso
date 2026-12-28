@@ -1,2 +1,2 @@
 # site-afmso
-sitedepublication 
+sitedepublication  
